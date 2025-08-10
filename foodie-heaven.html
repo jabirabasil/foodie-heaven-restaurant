@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie Heaven Restaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+      <!-- Brand Logo + Name -->
+      <a class="navbar-brand" href="#home">
+        <i class="bi bi-egg-fried"></i>
+        Foodie Haven
+      </a>
+
+      <!-- Mobile Toggle Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero section -->
+
+  <!-- <section class="hero" id="home">
+  <div class="container text-center hero-content" data-aos="fade-up">
+    <p class="text-warning fw-bold fs-4">Welcome to Our Restaurant</p>
+    <h1 class="mb-4">Delicious Meals, <br> Freshly Made Every Day</h1>
+    <p class="mb-4">Experience the finest dining with fresh ingredients, exquisite flavors, and a cozy atmosphere.</p>
+    <a href="#menu" class="btn btn-custom btn-lg">Explore Menu</a>
+  </div>
+</section> -->
+
+  <section class="hero" id="home">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+
+      <!-- Carousel Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      </div>
+
+      <!-- Carousel Items -->
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active"
+          style="background-image: url('./picccc1.jpg'); background-size: cover; background-position: center; height: 100vh;">
+          <div class="container text-center hero-content text-white">
+            <p class="text-warning fw-bold fs-4">Welcome to Our Restaurant</p>
+            <h1 class="mb-4">Delicious Meals,<br>Freshly Made Every Day</h1>
+            <p class="mb-4">Experience the finest dining with fresh ingredients, exquisite flavors, and a cozy
+              atmosphere.</p>
+            <a href="#menu" class="btn btn-custom btn-lg">Explore Menu</a>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item"
+          style="background-image: url('./ai-generated-pasta.jpg'); background-size: cover; background-position: center; height: 100vh;">
+          <div class="container text-center hero-content text-white">
+            <p class="text-warning fw-bold fs-4">Fresh Ingredients</p>
+            <h1 class="mb-4">Every Bite is a Taste of Quality</h1>
+            <p class="mb-4">We source only the freshest local produce for our dishes.</p>
+            <a href="#menu" class="btn btn-custom btn-lg">View Menu</a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item"
+          style="background-image: url('./front-view-burgers-stand.jpg'); background-size: cover; background-position: center; height: 100vh;">
+          <div class="container text-center hero-content text-white">
+            <p class="text-warning fw-bold fs-4">Cozy Atmosphere</p>
+            <h1 class="mb-4">Dine In Comfort & Style</h1>
+            <p class="mb-4">Enjoy our carefully curated interiors while savoring delicious food.</p>
+            <a href="#menu" class="btn btn-custom btn-lg">Book a Table</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+
+
+  <!-- about section -->
+
+  <div class="row col-md-12" id="about-us" style="width: 100%; margin-top: 70px;">
+    <h1 class="text-warning" style="text-align: center;">About Us</h1>
+  </div>
+
+
+
+  <div class="row m-4" id="about">
+    <div class="col-12 col-md-6">
+      <div class="container" style="flex: 0 0 50%; padding-top: 10px; text-align: justify;">
+        <p style="font-size: 18px; color: #555; line-height: 1.8; text-align: justify;">
+          Welcome to <strong>Foodie Haven</strong>, where flavor meets passion.
+          Our culinary philosophy is simple – fresh ingredients, authentic recipes,
+          and a touch of creativity in every dish. From farm-fresh vegetables and
+          tender, perfectly cooked meats to artisanal breads and decadent desserts,
+          each plate is a work of art. Our chefs carefully balance taste, texture,
+          and presentation to create meals that not only satisfy your hunger but
+          also excite your senses. Whether it’s a casual lunch, a family gathering,
+          or a romantic evening, we serve moments worth savoring with every bite.
+          we believe every meal should be a celebration.
+          Our chefs blend fresh, locally sourced ingredients with global flavors to create
+          dishes that are as beautiful as they are delicious. From sizzling starters to
+          decadent desserts, every bite is crafted with passion and precision. Whether
+          you’re enjoying a hearty breakfast, a quick lunch, or a romantic dinner, we
+          promise an unforgettable dining experience that delights all your senses.
+          we believe every meal should be a celebration.
+          Our chefs blend fresh, locally sourced ingredients with global flavors to create
+          dishes that are as beautiful as they are delicious. From sizzling starters to
+          decadent desserts, every bite is crafted with passion and precision. Whether
+          you’re enjoying a hearty breakfast, a quick lunch, or a romantic dinner, we
+          promise an unforgettable dining experience that delights all your senses.
+        </p>
+
+
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6">
+      <div class="container" style="flex: 0 0 50%;">
+        <img src="./food.jpg" width="100%" height="500px">
+      </div>
+    </div>
+  </div>
+  </div>
+
+
+  <!-- Menu Section -->
+
+  <section id="menu" class="py-5 bg-dark">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold text-warning">Our Delicious Menu</h2>
+      <div class="row g-4">
+
+        <!-- Dish 1 -->
+        <div class="col-md-4">
+          <div class="card shadow-lg border-0 menu-item">
+            <img src="./ai-generated-pasta.jpg" class="card-img-top" alt="Creamy Pasta">
+            <div class="card-body text-center">
+              <span class="badge bg-danger mb-2">Pasta</span>
+              <h5 class="card-title fw-bold">Creamy Truffle Pasta</h5>
+              <p class="card-text text-muted">Silky pasta coated in a rich truffle cream sauce with fresh herbs.</p>
+              <p class="fw-bold text-primary fs-5">$12.99</p>
+              <a href="#" class="btn btn-warning">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="col-md-4">
+          <div class="card shadow-lg border-0 menu-item">
+            <img src="./front-view-burgers-stand.jpg" class="card-img-top" alt="Burger">
+            <div class="card-body text-center">
+              <span class="badge bg-success mb-2">Burger</span>
+              <h5 class="card-title fw-bold">Gourmet Classic Burger</h5>
+              <p class="card-text text-muted">Juicy beef patty layered with cheddar, lettuce, and our secret sauce.</p>
+              <p class="fw-bold text-primary fs-5">$9.99</p>
+              <a href="#" class="btn btn-warning">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="col-md-4">
+          <div class="card shadow-lg border-0 menu-item">
+            <img src="./salad.jpg" class="card-img-top" alt="Salad">
+            <div class="card-body text-center">
+              <span class="badge bg-info mb-2">Salad</span>
+              <h5 class="card-title fw-bold">Garden Fresh Salad</h5>
+              <p class="card-text text-muted">A crisp mix of seasonal greens with a zesty lemon vinaigrette.</p>
+              <p class="fw-bold text-primary fs-5">$7.99</p>
+              <a href="#" class="btn btn-warning">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- service section -->
+  <section class="py-5" id="services" style="background-color: #ff9f43;">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="text-light " style="font-size: 30px;">Our Services</p>
+        <h2 class="fw-bold">What We Offer</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Service 1 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card">
+            <div class="service-icon mb-3">
+              <i class="bi bi-basket-fill"></i>
+            </div>
+            <h5 class="fw-bold">Fresh Ingredients</h5>
+            <p class="text-muted small">We use only the freshest and finest ingredients to prepare your meals.</p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card">
+            <div class="service-icon mb-3">
+              <i class="bi bi-truck"></i>
+            </div>
+            <h5 class="fw-bold">Fast Delivery</h5>
+            <p class="text-muted small">Enjoy our quick and efficient delivery service right to your doorstep.</p>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card">
+            <div class="service-icon mb-3">
+              <i class="bi bi-emoji-smile-fill"></i>
+            </div>
+            <h5 class="fw-bold">Customer Satisfaction</h5>
+            <p class="text-muted small">Your happiness is our priority — we ensure a great dining experience.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact-section -->
+
+  <div class="row col-md-12" id="contact" style="width: 100%; margin-top: 70px;">
+    <h1 class="text-warning" style="text-align: center;">Contact Us</h1>
+  </div>
+  <div class="row m-4">
+    <div class="col-12 col-md-6 col-lg-6">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7834.396793930695!2d76.43419856247358!3d10.948380940256648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba7d5e1c7189d8d%3A0xfee61304b42bd8ff!2sChangaleeri%2C%20Kerala!5e0!3m2!1sen!2sin!4v1749549339548!5m2!1sen!2sin"
+        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </div>
+
+
+    <div class="col-12 col-md-6 col-lg-6">
+      <form action="tables.html" method="post">
+        <label for="name"></label>
+        <input type="text" name="name" id="name" placeholder="Your name here"
+          style="height: 40px; width: 100%; border:5px solid   #ff9f43;">
+        <br><br>
+
+        <label for="email"></label>
+        <input type="email" name="email" id="email" placeholder="Enter your email"
+          style="height: 40px; width: 100%; border:5px solid  #ff9f43;">
+        <br><br>
+
+        <label for="phone number"></label>
+        <input type="number" name="phone" id="phone" placeholder="Enter your number"
+          style="height: 40px; width: 100%; border:5px solid  #ff9f43;">
+        <br><br>
+
+        <label for="msg"></label>
+        <textarea name="msg" id="msg" cols="25" rows="5" placeholder="Message"
+          style="height: 100px; width: 100%; border:5px solid   #ff9f43;"></textarea>
+        <br><br>
+
+        <button type="button" class="btn btn-info" style="background-color: #ff9f43;">send message</button>
+      </form>
+
+    </div>
+  </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container" id="contact">
+      <div class="row">
+
+        <!-- Brand Info -->
+        <div class="col-md-4">
+          <h5>🍽 MyRestaurant</h5>
+          <p>Serving delicious meals with love and passion since 1990. Come and taste the difference.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-4">
+          <h5>Contact</h5>
+          <p><i class="bi bi-geo-alt"></i> 123 Food Street, Flavor Town</p>
+          <p><i class="bi bi-telephone"></i> +1 234 567 890</p>
+          <p><i class="bi bi-clock"></i> Mon-Sun: 7PM - 9PM</p>
+          <div class="social-icons">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom mt-4">
+        <p>&copy; 2025 MyRestaurant. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
